@@ -241,6 +241,6 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-Developed by **Shan**
+Developed by **ABDUL HANAN ASIF**
 
 ---
