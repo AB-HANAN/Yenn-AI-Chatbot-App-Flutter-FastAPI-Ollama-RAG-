@@ -1,0 +1,27 @@
+# General
+.env
+*.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Backend
+backend/.env
+backend/db/
+backend/**/__pycache__/
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+android/.gradle/
+android/local.properties
+
+# IDE
+.idea/
+.vscode/
